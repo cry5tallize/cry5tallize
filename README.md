@@ -3,16 +3,18 @@
 <p align="center">Full-stack developer interested in systems programming and AI tooling.</p>
 
 <p align="center">
-  <a href="#精选项目">精选项目</a>　·　<a href="#常用技术">常用技术</a>　·　<a href="#贡献记录">贡献记录</a>　·　<a href="https://github.com/cry5tallize?tab=repositories">全部仓库 ↗</a>
+  <a href="#精选项目">精选项目</a>　·　<a href="#常用技术">常用技术</a>　·　<a href="#开发统计">开发统计</a>　·　<a href="#贡献记录">贡献记录</a>　·　<a href="https://github.com/cry5tallize?tab=repositories">全部仓库 ↗</a>
 </p>
 
 ## 精选项目
 
 [![LinkHarbor · 跨平台本地媒体库](./linkharbor.svg)](https://github.com/cry5tallize/linkharbor)
 
-**[LinkHarbor](https://github.com/cry5tallize/linkharbor)** 是一款桌面应用，把小红书、抖音和快手的图文与视频收进同一个本地资料库。批量粘贴分享链接，预览后按需保存。下次找素材，直接搜关键词，不用再翻三个应用的收藏夹。
+**把分享链接变成可搜索的本地素材库。**
 
-[界面预览](https://github.com/cry5tallize/linkharbor/blob/HEAD/docs/assets/readme/workspace-ui.png)　·　[快速上手 →](https://github.com/cry5tallize/linkharbor#从一条笔记到本地文件)
+在 LinkHarbor 里混合粘贴小红书、抖音和快手的分享链接，预览后勾选要保存的图片和视频。即使忘了出处，也能用关键词找回素材。
+
+**[查看源码 ↗](https://github.com/cry5tallize/linkharbor)**　·　[界面预览](https://github.com/cry5tallize/linkharbor/blob/HEAD/docs/assets/readme/workspace-ui.png)　·　[快速上手](https://github.com/cry5tallize/linkharbor#从一条笔记到本地文件)
 
 | 其他项目 | 简介 |
 | :--- | :--- |
@@ -30,6 +32,33 @@
 | 消息与事件流 | <img src="https://skillicons.dev/icons?i=kafka" width="20" alt="" /> Apache Kafka |
 | 开发与协作 | <img src="https://resources.jetbrains.com/storage/products/company/brand/logos/GoLand_icon.svg" width="20" alt="" /> GoLand　<img src="https://skillicons.dev/icons?i=vscode" width="20" alt="" /> VS Code　<img src="https://skillicons.dev/icons?i=git" width="20" alt="" /> Git　<img src="https://skillicons.dev/icons?i=githubactions" width="20" alt="" /> GitHub Actions |
 
+## 开发统计
+
+<details open>
+<summary>提交记录、语言分布与连续贡献天数</summary>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=cry5tallize&locale=cn&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github&custom_title=开发统计" />
+  <img src="https://github-readme-stats.vercel.app/api?username=cry5tallize&locale=cn&show_icons=true&include_all_commits=true&theme=default&hide_border=true&rank_icon=github&custom_title=开发统计" alt="开发统计" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cry5tallize&locale=cn&layout=compact&langs_count=8&theme=github_dark&hide_border=true&custom_title=仓库语言分布" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cry5tallize&locale=cn&layout=compact&langs_count=8&theme=default&hide_border=true&custom_title=仓库语言分布" alt="仓库语言分布" />
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=cry5tallize&locale=zh_Hans&theme=github-dark-blue&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=cry5tallize&locale=zh_Hans&theme=default&hide_border=true" alt="连续贡献天数" />
+</picture>
+</p>
+
+语言占比按仓库代码量计算，不代表熟练程度。
+
+</details>
+
 ## 贡献记录
 
 <a href="https://github.com/cry5tallize?tab=overview#js-contribution-activity">
@@ -46,28 +75,6 @@
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
   <img width="100%" src="./profile-3d-contrib/profile-green.svg" alt="三维贡献日历，柱高表示当天的贡献次数" />
 </picture>
-
-</details>
-
-<details>
-<summary><strong>开发统计</strong> · 提交记录、语言分布与连续贡献天数</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=cry5tallize&locale=cn&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github&custom_title=开发统计" />
-  <img src="https://github-readme-stats.vercel.app/api?username=cry5tallize&locale=cn&show_icons=true&include_all_commits=true&theme=default&hide_border=true&rank_icon=github&custom_title=开发统计" alt="开发统计" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cry5tallize&locale=cn&layout=compact&langs_count=8&theme=github_dark&hide_border=true&custom_title=仓库语言分布" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cry5tallize&locale=cn&layout=compact&langs_count=8&theme=default&hide_border=true&custom_title=仓库语言分布" alt="仓库语言分布" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=cry5tallize&locale=zh_Hans&theme=github-dark-blue&hide_border=true" />
-  <img src="https://streak-stats.demolab.com/?user=cry5tallize&locale=zh_Hans&theme=default&hide_border=true" alt="连续贡献天数" />
-</picture>
-
-语言占比按仓库代码量计算，不代表熟练程度。第三方统计可能有延迟。
 
 </details>
 
