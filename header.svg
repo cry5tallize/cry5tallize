@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 204">
+<title>cry5tallize · 全栈开发者</title>
+<style>
+  @media (prefers-color-scheme: light) {
+    #bg stop:first-child { stop-color: #f0f7ff; }
+    #bg stop:last-child { stop-color: #c5ecf6; }
+    text { fill: #102c48; }
+    svg > g { stroke: #167699; }
+    svg > path { stroke: #087e83; }
+  }
+</style>
+<defs>
+<linearGradient id="bg"><stop stop-color="#0b152c"/><stop offset="1" stop-color="#103954"/></linearGradient>
+<linearGradient id="ice" x2=".4" y2="1"><stop stop-color="#baffef"/><stop offset="1" stop-color="#329af5"/></linearGradient>
+</defs>
+<rect width="960" height="204" rx="16" fill="url(#bg)"/>
+<g transform="translate(771 102)" fill="none" stroke="#59dae5" stroke-opacity=".24">
+<path id="ring" d="M0 -92 80 -46 80 46 0 92 -80 46 -80 -46Z"/>
+<use href="#ring" transform="scale(1.32)"/><use href="#ring" transform="scale(1.64)"/>
+<g stroke="none">
+<path fill="url(#ice)" d="M0 -79 54 -32 54 31 0 79 -54 31 -54 -32Z"/>
+<path fill="#eefeff" d="M0 -79 0 -8 -54 -32Z"/>
+<path fill="#64e6da" d="M0 -8 54 -32 0 79Z"/>
+<path fill="#2775c4" d="M0 79 54 -32 54 31Z"/>
+<path fill="#174d95" d="M0 79 -54 31 0 -8Z"/>
+</g></g>
+<text x="54" y="115" fill="#f2fbff" font-family="Consolas,monospace" font-size="76" font-weight="bold" letter-spacing="-3">cry5tallize</text>
+<path stroke="#65e7d8" stroke-width="5" d="M59 151h83m9 0h12"/>
+</svg>
