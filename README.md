@@ -27,7 +27,7 @@
 | 方向 | 技术与工具 |
 | :--- | :--- |
 | 前端开发 | <img src="https://skillicons.dev/icons?i=react" width="20" alt="" /> React　<img src="https://skillicons.dev/icons?i=vue" width="20" alt="" /> Vue |
-| 桌面开发 | <img src="https://github.com/wailsapp.png?size=64" width="20" alt="" /> Wails　<img src="./mygo.svg" width="20" alt="" /> Mygo |
+| 桌面开发 | <img src="https://github.com/wailsapp.png?size=64" width="20" alt="" /> Wails　<a href="https://github.com/egoist/mygo"><img src="https://raw.githubusercontent.com/egoist/mygo/HEAD/website/public/favicon.svg" width="20" alt="" /> MyGo</a> |
 | 编程语言 | <img src="https://skillicons.dev/icons?i=go" width="20" alt="" /> Go　<img src="https://skillicons.dev/icons?i=python" width="20" alt="" /> Python　<img src="https://skillicons.dev/icons?i=ts" width="20" alt="" /> TypeScript　<img src="https://skillicons.dev/icons?i=js" width="20" alt="" /> JavaScript |
 | 运行环境 | <img src="https://skillicons.dev/icons?i=linux" width="20" alt="" /> Linux　<img src="https://skillicons.dev/icons?i=windows" width="20" alt="" /> Windows　<img src="https://skillicons.dev/icons?i=nodejs" width="20" alt="" /> Node.js　<img src="https://skillicons.dev/icons?i=bun" width="20" alt="" /> Bun　<img src="https://skillicons.dev/icons?i=docker" width="20" alt="" /> Docker |
 | 数据库与缓存 | <img src="https://skillicons.dev/icons?i=postgres" width="20" alt="" /> PostgreSQL　<img src="https://skillicons.dev/icons?i=mysql" width="20" alt="" /> MySQL　<img src="https://skillicons.dev/icons?i=mongodb" width="20" alt="" /> MongoDB　<img src="https://skillicons.dev/icons?i=redis" width="20" alt="" /> Redis |
