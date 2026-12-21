@@ -1,14 +1,23 @@
 <img src="./header.svg" width="100%" alt="cry5tallize · 全栈开发者" />
 
-Full-stack developer interested in systems programming and AI tooling.
+<p align="center">Full-stack developer interested in systems programming and AI tooling.</p>
 
-[全部仓库](https://github.com/cry5tallize?tab=repositories) · [贡献记录](#贡献记录) · [开发统计](#开发统计)
+<p align="center">
+  <a href="#精选项目">精选项目</a>　·　<a href="#常用技术">常用技术</a>　·　<a href="#贡献记录">贡献记录</a>　·　<a href="https://github.com/cry5tallize?tab=repositories">全部仓库 ↗</a>
+</p>
 
 ## 精选项目
 
-- **[LinkHarbor](https://github.com/cry5tallize/linkharbor)**　解析、整理和下载小红书、快手与抖音的图文和视频。
-- **[goavc](https://github.com/cry5tallize/goavc)**　用纯 Go 实现的 H.264 视频编解码库。
-- **[Fizgig-CN-Patch](https://github.com/cry5tallize/Fizgig-CN-Patch)**　为 Fizgig 训练器提供中文补丁。
+[![LinkHarbor · 跨平台本地媒体库](./linkharbor.svg)](https://github.com/cry5tallize/linkharbor)
+
+**[LinkHarbor](https://github.com/cry5tallize/linkharbor)** 是一款桌面应用，把小红书、抖音和快手的图文与视频收进同一个本地资料库。批量粘贴分享链接，预览后按需保存。下次找素材，直接搜关键词，不用再翻三个应用的收藏夹。
+
+[界面预览](https://github.com/cry5tallize/linkharbor/blob/HEAD/docs/assets/readme/workspace-ui.png)　·　[快速上手 →](https://github.com/cry5tallize/linkharbor#从一条笔记到本地文件)
+
+| 其他项目 | 简介 |
+| :--- | :--- |
+| **[goavc](https://github.com/cry5tallize/goavc)** | 纯 Go 实现的 H.264 视频编解码库 |
+| **[Fizgig-CN-Patch](https://github.com/cry5tallize/Fizgig-CN-Patch)** | Fizgig 训练器的中文补丁 |
 
 ## 常用技术
 
@@ -23,15 +32,15 @@ Full-stack developer interested in systems programming and AI tooling.
 
 ## 贡献记录
 
-[查看完整贡献记录 ↗](https://github.com/cry5tallize?tab=overview#js-contribution-activity)
-
+<a href="https://github.com/cry5tallize?tab=overview#js-contribution-activity">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cry5tallize/cry5tallize/output/github-contribution-grid-snake-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/cry5tallize/cry5tallize/output/github-contribution-grid-snake.svg" alt="贪吃蛇沿着贡献记录移动" />
+  <img width="100%" src="https://raw.githubusercontent.com/cry5tallize/cry5tallize/output/github-contribution-grid-snake.svg" alt="贡献热力图动画，点击查看完整贡献记录" />
 </picture>
+</a>
 
 <details>
-<summary>展开三维贡献日历</summary>
+<summary><strong>三维贡献日历</strong></summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
@@ -40,10 +49,8 @@ Full-stack developer interested in systems programming and AI tooling.
 
 </details>
 
-## 开发统计
-
 <details>
-<summary>查看提交统计、仓库语言分布和连续贡献天数</summary>
+<summary><strong>开发统计</strong> · 提交记录、语言分布与连续贡献天数</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=cry5tallize&locale=cn&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github&custom_title=开发统计" />

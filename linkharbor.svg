@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210">
+  <title>LinkHarbor · 跨平台本地媒体库</title>
+  <defs>
+    <linearGradient id="sea" x2="1" y2=".35">
+      <stop stop-color="#081f36"/><stop offset="1" stop-color="#105577"/>
+    </linearGradient>
+    <linearGradient id="wave" x2="1" y2="0">
+      <stop stop-color="#19a8bc" stop-opacity="0"/><stop offset="1" stop-color="#59eed3"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="960" height="210" rx="16"/></clipPath>
+    <path id="tide" d="M290 211C470 212 520 45 680 113S882 184 1000 63"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="210" fill="url(#sea)"/>
+    <g stroke="url(#wave)" fill="none" stroke-width="2">
+      <use href="#tide"/><use href="#tide" y="10"/><use href="#tide" y="20"/>
+      <use href="#tide" y="30"/><use href="#tide" y="40"/><use href="#tide" y="50"/>
+      <use href="#tide" y="60"/><use href="#tide" y="70"/><use href="#tide" y="80"/>
+    </g>
+    <g transform="translate(740 105)">
+      <g transform="rotate(-14) translate(-99 -70)">
+        <rect width="135" height="118" rx="12" fill="#4edad1"/>
+        <circle cx="30" cy="30" r="11" fill="#eafffc"/>
+        <path d="M8 92 46 47 71 76 94 53 127 92Z" fill="#137790"/>
+      </g>
+      <g transform="rotate(10) translate(-28 -56)">
+        <rect width="132" height="118" rx="13" fill="#effbff"/>
+        <rect x="8" y="8" width="116" height="81" rx="7" fill="#1763b4"/>
+        <path d="M55 28 87 48 55 68Z" fill="white"/>
+        <path d="M14 103H118" stroke="#a6cde3" stroke-width="5"/>
+        <path d="M14 103H57" stroke="#138f9d" stroke-width="5"/>
+      </g>
+    </g>
+    <text x="47" y="105" font-family="Segoe UI, sans-serif" font-size="65" font-weight="700" letter-spacing="-2" fill="#f4fbff">Link<tspan fill="#73ecda">Harbor</tspan></text>
+    <text x="51" y="155" font-family="Microsoft YaHei, sans-serif" font-size="27" letter-spacing="3" fill="#d4eef9">跨平台本地媒体库</text>
+  </g>
+</svg>
