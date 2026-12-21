@@ -6,6 +6,7 @@ Full-stack developer interested in systems programming and AI tooling.
 
 ## 精选项目
 
+- **[LinkHarbor](https://github.com/cry5tallize/linkharbor)**　解析、整理和下载小红书、快手与抖音的图文和视频。
 - **[goavc](https://github.com/cry5tallize/goavc)**　用纯 Go 实现的 H.264 视频编解码库。
 - **[Fizgig-CN-Patch](https://github.com/cry5tallize/Fizgig-CN-Patch)**　为 Fizgig 训练器提供中文补丁。
 
@@ -22,17 +23,22 @@ Full-stack developer interested in systems programming and AI tooling.
 
 ## 贡献记录
 
+[查看完整贡献记录 ↗](https://github.com/cry5tallize?tab=overview#js-contribution-activity)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cry5tallize/cry5tallize/output/github-contribution-grid-snake-dark.svg" />
   <img width="100%" src="https://raw.githubusercontent.com/cry5tallize/cry5tallize/output/github-contribution-grid-snake.svg" alt="贪吃蛇沿着贡献记录移动" />
 </picture>
 
+<details>
+<summary>展开三维贡献日历</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cry5tallize/cry5tallize/main/profile-3d-contrib/profile-night-rainbow.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/cry5tallize/cry5tallize/main/profile-3d-contrib/profile-green-animate.svg" alt="三维贡献日历" />
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+  <img width="100%" src="./profile-3d-contrib/profile-green.svg" alt="三维贡献日历，柱高表示当天的贡献次数" />
 </picture>
 
+</details>
 
 ## 开发统计
 
