@@ -18,6 +18,7 @@
 
 | 其他项目 | 简介 |
 | :--- | :--- |
+| **[139Pan Manager](https://github.com/cry5tallize/139Pan-Uploader)** | 自托管的 139 网盘管理工具。在浏览器中管理服务器文件、批量上传文件夹、创建分享链接。 |
 | **[goavc](https://github.com/cry5tallize/goavc)** | 纯 Go 实现的 H.264 视频编解码库 |
 | **[Fizgig-CN-Patch](https://github.com/cry5tallize/Fizgig-CN-Patch)** | Fizgig 训练器的中文补丁 |
 
@@ -25,6 +26,8 @@
 
 | 方向 | 技术与工具 |
 | :--- | :--- |
+| 前端开发 | <img src="https://skillicons.dev/icons?i=react" width="20" alt="" /> React　<img src="https://skillicons.dev/icons?i=vue" width="20" alt="" /> Vue |
+| 桌面开发 | <img src="https://github.com/wailsapp.png?size=64" width="20" alt="" /> Wails　<img src="./mygo.svg" width="20" alt="" /> Mygo |
 | 编程语言 | <img src="https://skillicons.dev/icons?i=go" width="20" alt="" /> Go　<img src="https://skillicons.dev/icons?i=python" width="20" alt="" /> Python　<img src="https://skillicons.dev/icons?i=ts" width="20" alt="" /> TypeScript　<img src="https://skillicons.dev/icons?i=js" width="20" alt="" /> JavaScript |
 | 运行环境 | <img src="https://skillicons.dev/icons?i=linux" width="20" alt="" /> Linux　<img src="https://skillicons.dev/icons?i=windows" width="20" alt="" /> Windows　<img src="https://skillicons.dev/icons?i=nodejs" width="20" alt="" /> Node.js　<img src="https://skillicons.dev/icons?i=bun" width="20" alt="" /> Bun　<img src="https://skillicons.dev/icons?i=docker" width="20" alt="" /> Docker |
 | 数据库与缓存 | <img src="https://skillicons.dev/icons?i=postgres" width="20" alt="" /> PostgreSQL　<img src="https://skillicons.dev/icons?i=mysql" width="20" alt="" /> MySQL　<img src="https://skillicons.dev/icons?i=mongodb" width="20" alt="" /> MongoDB　<img src="https://skillicons.dev/icons?i=redis" width="20" alt="" /> Redis |
@@ -39,19 +42,19 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=cry5tallize&locale=cn&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github&custom_title=开发统计" />
-  <img src="https://github-readme-stats.vercel.app/api?username=cry5tallize&locale=cn&show_icons=true&include_all_commits=true&theme=default&hide_border=true&rank_icon=github&custom_title=开发统计" alt="开发统计" />
+  <source media="(prefers-color-scheme: dark)" srcset="./stats/overview-dark.svg" />
+  <img src="./stats/overview.svg" alt="累计提交、星标、拉取请求、议题与参与项目" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cry5tallize&locale=cn&layout=compact&langs_count=8&theme=github_dark&hide_border=true&custom_title=仓库语言分布" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cry5tallize&locale=cn&layout=compact&langs_count=8&theme=default&hide_border=true&custom_title=仓库语言分布" alt="仓库语言分布" />
+  <source media="(prefers-color-scheme: dark)" srcset="./stats/languages-dark.svg" />
+  <img src="./stats/languages.svg" alt="仓库语言分布" />
 </picture>
 </p>
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=cry5tallize&locale=zh_Hans&theme=github-dark-blue&hide_border=true" />
-  <img src="https://streak-stats.demolab.com/?user=cry5tallize&locale=zh_Hans&theme=default&hide_border=true" alt="连续贡献天数" />
+  <source media="(prefers-color-scheme: dark)" srcset="./stats/streak-dark.svg" />
+  <img src="./stats/streak.svg" alt="累计贡献与连续贡献天数" />
 </picture>
 </p>
 
